@@ -1,5 +1,12 @@
-n2=int(input("Enter the first number"))
-n1=int(input("Enter the second number"))
-addition=n1+n2
-print("the sum is: ",addition)
 
+def add(a, b):
+    return a + b
+
+
+if __name__ == "__main__":
+    num1 = int(input("Enter first number: "))
+    num2 = int(input("Enter second number: "))
+
+    result = add(num1, num2)
+
+    print("Addition:", result)
